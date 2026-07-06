@@ -1,0 +1,24 @@
+{
+  "name": "api-testing-project",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest --runInBand",
+    "perf": "node scripts/performance.js",
+    "report:e2e": "node scripts/report-e2e-results.js",
+    "test:server": "node scripts/test-server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.3",
+    "dotenv": "^16.4.1",
+    "express": "^4.19.0"
+  },
+  "devDependencies": {
+    "autocannon": "^8.0.0",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "xlsx": "^0.18.5",
+    "jimp": "^0.22.10"
+  }
+}
